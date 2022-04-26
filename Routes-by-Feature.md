@@ -2,7 +2,9 @@
 ### Frontend
  - `/home`: splash page with login / signup modal
 ### API
- - ``
+- `POST /api/session`? : existing user login
+- `POST /api/users`: new user registration
+- `GET /api/users/logout`?: logout
 # F1: Boards
 ### Frontend
 

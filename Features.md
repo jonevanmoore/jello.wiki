@@ -7,6 +7,9 @@
 * Logged out users are directed to a splash page.
 
 # F1: Boards
+
+* Logged in users can create a new board.
+
 # F2: Lists & Cards
 # F3: Sharing Boards
 # F4: Comments

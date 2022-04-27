@@ -17,11 +17,12 @@
 ### Frontend
  - `/boards/:board_id` - lists & cards for a single board
 ### API
+#### Lists
  - `GET /api/boards/:board_id` - collection of lists in a single board
  - `POST /api/boards/:board_id/lists` - create a new list
  - `PUT /api/lists/:list_id` -  edit a list title
  - `DELETE /api/lists/:list_id` - delete list
-
+#### Cards
  - `GET /api/boards/:board_id` - collection of cards in a single list
  - `POST /api/lists/:list_id/cards` - create a new card
  - `PUT /api/cards/:card_id` - edit card

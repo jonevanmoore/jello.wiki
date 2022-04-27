@@ -4,9 +4,12 @@
   - [ ] Unauthenticated visits are redirected to `/home`
   - [ ] Authenticated visits are not redirected to `/home`
 - As any user, I can use the Demo User to try out the site.
-
+  - [ ] There is a demo user button
+  - [ ] Clicking the demo user button logs the user into the demo user account
 - As a user, I can login to my account, so that I can access my boards, lists, and cards
-
+  - [ ] Login Button Displays Login / Signup Modal
+  - [ ] Successful login redirects user to /dashboard
+  - [ ] Unsuccessful login displays error message
 - As a user, I can logout.
 
 - As an unregistered user, I can sign up for an account.

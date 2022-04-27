@@ -70,8 +70,50 @@
 
 # F3: Sharing Boards
 
+### As a logged-in user, I can share my boards with other users, so that I can collaborate with them.
+- [ ] When a logged-in user wants to share the board, they must own the board.
+  - [ ] If the user isn’t logged in, they will be redirected to the login page.
+  - [ ] If the logged-in user does not own the board, the Share button will not be visible to them.
+- [ ] The Share button will open a modal for the owner of the board.
+- [ ] After filling out the input field, the logged-in user can submit with a submit button.
+- [ ] If the input is an invalid email or invalid username, then the Share Modal will deny the submission.
+  - [ ] The Share modal will show an error asking the owner to use a valid email or username to share.
+
+### As a logged-in user, I can see who has access to my boards.
+- [ ] A logged-in user can view a list of users who have access to the board.
+- [ ] Each member who has access will display their profile icon.
+
+### As a logged-in user, I can revoke access from my boards.
+- [ ] If the logged-in user owns the board, then the user can revoke access from users to their board.
+- [ ] If the logged-in user does not own the board, then the user cannot revoke access from other users to the board.
 
 # F4: Comments
+
+### As a logged-in user, I can read comments for each card in case someone left some feedback or updates regarding the card.
+- [ ] When a logged-in user clicks on a card, the user can view a list of comments posted underneath a brief description of the card.
+
+  - [ ] If the user is not logged-in, they will be redirected to the login page.
+- [ ] Each comment will include a body, the user, the user’s profile icon, and a date of when they commented.
+
+### As a logged-in user, I can create comments on cards when I want to leave some feedback.
+- [ ] If the user is not logged-in, they will be redirected to the login page.
+- [ ] If the logged-in user wants to leave a comment, a comment input field will allow for text up to 300 characters.
+- [ ] Once the user is satisfied with their comment, they can submit their comment with a Save button.
+  - [ ] If the comment input field is empty, the comment input field will display an error asking the user to input a comment with 2 characters or more.
+
+### As a logged-in user, I can edit my comments
+- [ ] If the logged-in user wishes to update a comment, they must own the comment.
+- [ ] If the user is logged-in and they own the comment, an edit button will display underneath each comment they leave.
+- [ ] If the user clicks the edit button, the comment input field form will open and allow the user to edit their comment.
+  - [ ] If they edit their comment to be shorter than 2 characters, the form will display an error asking the user to make their comment 2 characters or more.
+- [ ] Once the user is satisfied with their edited comment, they can click the Save button and it will submit their edit.
+- [ ] Once the edit is saved, the date will show an “(edited)” next to the timestamp.
+
+### As a logged-in user, I can delete my comments
+- [ ] If the user is logged-in and they own the comment, they can click the Delete button underneath their comment.
+  - [ ] If the user is not logged-in, they will be redirected to the login page.
+  - [ ] If the user does not own the comment, the delete button will not be visible to them.
+- [ ] Once the user clicks the Delete button, the comment will be removed.
 
 # Bonus 1: Board Settings
 

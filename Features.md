@@ -1,4 +1,11 @@
 # F0: User Auth
+
+* Users can sign up, log in, and log out.
+* Users can use a demo user button to try the site.
+* Users can't use the site without having an account and being logged in.
+* Logged in users are directed to their workspace page which displays all their boards.
+* Logged out users are directed to a splash page.
+
 # F1: Boards
 # F2: Lists & Cards
 # F3: Sharing Boards

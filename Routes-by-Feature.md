@@ -9,10 +9,10 @@
 ### Frontend
  - `/boards`: logged-in users dashboard to their boards
 ### API
- - `GET /api/boards`: grid layout of boards
- - `POST /api/boards`: new board
- - `PUT /api/boards/:board_id`: edit board
- - `DELETE /api/boards/:board_id`: delete board
+ - `GET /api/boards` - grid layout of boards
+ - `POST /api/boards` - new board
+ - `PUT /api/boards/:board_id` - edit board
+ - `DELETE /api/boards/:board_id` - delete board
 # F2: Lists & Cards
 ### Frontend
 

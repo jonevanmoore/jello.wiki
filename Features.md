@@ -8,9 +8,9 @@
 
 # F1: Boards
 
-* Logged in users can create a new board
-* Logged in users can rename their boards
-* Logged in users can delete their boards
+* Users can create a new board
+* Users can rename their boards
+* Users can delete their boards
 
 # F2: Lists & Cards
 
@@ -21,6 +21,11 @@
 
 # F3: Sharing Boards
 # F4: Comments
+
+* Users can add comments to cards
+* Users can edit their comments
+* Users can delete their comments
+
 # Bonus 1: Board Settings
 # Bonus 2: Board Templates
 # Potential Future Features

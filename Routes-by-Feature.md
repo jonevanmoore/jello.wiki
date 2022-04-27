@@ -50,6 +50,6 @@
  - `/boards`
 ### API
  - `GET /api/workspaces` - collection of workspaces 
- - `POST /api/workspaces` - creating a new board using a template
- - `PUT /api/workspaces/:workspace_id` - update the board template
- - `DELETE /api/workspaces/workspace_id` - removing the board template 
+ - `POST /api/workspaces` - creating a new workspace
+ - `PUT /api/workspaces/:workspace_id` - update the workspace title
+ - `DELETE /api/workspaces/workspace_id` - removing the workspace

@@ -9,6 +9,7 @@
 # F1: Boards
 
 * Users can create a new board
+* Users can read all boards owned by them or shred with them
 * Users can rename their boards
 * Users can delete their boards
 
@@ -16,11 +17,14 @@
 
 1. Lists
 * Users can add lists to their boards
+* Users can read all lists on their boards
 * Users can rename their lists
 * Users can reorder their lists
 * Users can delete their lists
+
 2. Cards
 * Users can add cards to their lists
+* Users can read all cards on their lists
 * Users can edit cards in their lists
 * Users can delete cards in their lists
 
@@ -28,6 +32,7 @@
 # F4: Comments
 
 * Users can add comments to cards
+* Users can read all comments in their cards
 * Users can edit their comments
 * Users can delete their comments
 

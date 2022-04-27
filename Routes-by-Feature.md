@@ -7,7 +7,7 @@
 - `GET /api/users/logout`?: logout
 # F1: Boards
 ### Frontend
- - `/boards`: logged-in users dashboard to their boards
+ - `/boards` - logged-in users dashboard to their boards
 ### API
  - `GET /api/boards` - grid layout of boards
  - `POST /api/boards` - new board

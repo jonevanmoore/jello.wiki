@@ -14,10 +14,15 @@
 
 # F2: Lists & Cards
 
+1. Lists
 * Users can add lists to their boards
 * Users can rename their lists
 * Users can reorder their lists
 * Users can delete their lists
+2. Cards
+* Users can add cards to their lists
+* Users can edit cards in their lists
+* Users can delete cards in their lists
 
 # F3: Sharing Boards
 # F4: Comments

@@ -27,9 +27,9 @@
 * Users can delete their comments
 
 # Bonus 1: Board Settings
-# Bonus 2: Board Templates
+# Bonus 2: Workspaces
 # Potential Future Features
 - File Attachments on Cards
 - Activity Log on Cards
 - Workspaces to organize Boards
-- Sharing Workspaces
+- Templates

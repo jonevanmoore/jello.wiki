@@ -41,6 +41,21 @@
 
 # F2: Lists & Cards
 
+### As a logged-in user, I can see the lists on my boards
+ - [ ] 
+
+### As a logged-in user, I can add a list to my boards
+
+
+### As a logged-in user, I can rename a list
+
+
+### As a logged-in user, I can reorder a list
+
+
+### As a logged-in user, I can delete a list. 
+
+
 # F3: Sharing Boards
 
 # F4: Comments

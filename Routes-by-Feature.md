@@ -15,9 +15,17 @@
  - `DELETE /api/boards/:board_id` - delete board
 # F2: Lists & Cards
 ### Frontend
-
+ - `/boards/:board_id` - lists & cards for a single board
 ### API
+ - `GET /api/boards/:board_id` - collection of lists in a single board
+ - `POST /api/boards/:board_id/lists` - create a new list
+ - `PUT /api/lists/:list_id` -  edit a list title
+ - `DELETE /api/lists/:list_id` - delete list
 
+ - `GET /api/boards/:board_id` - collection of cards in a single list
+ - `POST /api/lists/:list_id/cards` - create a new card
+ - `PUT /api/cards/:card_id` - edit card
+ - `DELETE /api/cards/:card_id` - delete card
 # F3: Sharing Boards
 ### Frontend
 

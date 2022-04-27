@@ -8,7 +8,9 @@
 
 # F1: Boards
 
-* Logged in users can create a new board.
+* Logged in users can create a new board
+* Logged in users can rename their boards
+* Logged in users can delete their boards
 
 # F2: Lists & Cards
 

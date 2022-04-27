@@ -1,6 +1,6 @@
 Welcome to the Jello wiki!
 
 Table of Contents:
-- Features
-- Routes by Feature
-- User Stories by Feature
+- [Features](https://github.com/jonevanmoore/jello-python-project/wiki/Features)
+- [Routes by Feature](https://github.com/jonevanmoore/jello-python-project/wiki/Routes-by-Feature)
+- [User Stories and Acceptance Criteria by Feature](https://github.com/jonevanmoore/jello-python-project/wiki/Acceptance-Criteria-by-Feature)

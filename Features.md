@@ -11,6 +11,12 @@
 * Logged in users can create a new board.
 
 # F2: Lists & Cards
+
+* Users can add lists to their boards
+* Users can rename their lists
+* Users can reorder their lists
+* Users can delete their lists
+
 # F3: Sharing Boards
 # F4: Comments
 # Bonus 1: Board Settings

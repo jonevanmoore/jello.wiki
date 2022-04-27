@@ -42,21 +42,34 @@
 # F2: Lists & Cards
 
 ### As a logged-in user, I can see the lists on my boards
- - [ ] 
-
+ - [ ] The correct lists are displayed on the board view page
+ - [ ] The lists are displayed in the correct order
 ### As a logged-in user, I can add a list to my boards
-
+ - [ ] There is an Add List button in a list section
+ - [ ] Clicking the Add List button opens a form for the title with confirm and cancel buttons
+ - [ ] Clicking on the background clears and hides the form
+ - [ ] Inputting a title and clicking the confirm button creates the list
+ - [ ] The new list is the last list in the board
+ - [ ] Clicking the confirm button without inputting a title displays an error message and does not create the list
 
 ### As a logged-in user, I can rename a list
-
+- [ ] Clicking on the title of a list makes the title editable 
+  - [ ] cursor:pointer on hover, with cursor:text on hover while editable.
+- [ ] Clicking on the background confirms the edit
+- [ ] If the title is deleted or only whitespace, the old title is displayed
 
 ### As a logged-in user, I can reorder a list
-
+- [ ] A list can be dragged by the title to change the order.
+- [ ] When dragged, the list tilts slightly and follows the cursor, and a placeholder shape is present in the column that the list will be dropped into if dropped.
+- [ ] Dropping the list should modify the appropriate columns so that the list order persists on refresh or reload
 
 ### As a logged-in user, I can delete a list. 
-
+- [ ] A delete button / 'X' icon is present in the top right corner of the list
+- [ ] Clicking on the button deletes the list
+- [ ] If the list has cards in it, a confirmation prompt should appear with "confirm delete" and cancel buttons, which should behave as expected.
 
 # F3: Sharing Boards
+
 
 # F4: Comments
 

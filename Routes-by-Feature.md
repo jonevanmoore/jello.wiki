@@ -45,11 +45,11 @@
  - `GET /api/boards/:board_id/settings` - list of customizable settings for a single board
  - `POST /api/boards/:board_id/settings` - save settings
  - `PUT /api/boards/:board_id/settings` - update settings
-# Bonus 2: Board Templates
+# Bonus 2: Workspaces
 ### Frontend
- - `/boards/templates`
+ - `/boards`
 ### API
- - `GET /api/boards/templates` - collection of templates for a new board
- - `POST /api/boards` - creating a new board using a template
- - `PUT /api/boards/:board_id/settings` - update the board template
- - `DELETE /api/boards/:board_id/settings` - removing the board template 
+ - `GET /api/workspaces` - collection of workspaces 
+ - `POST /api/workspaces` - creating a new board using a template
+ - `PUT /api/workspaces/:workspace_id` - update the board template
+ - `DELETE /api/workspaces/workspace_id` - removing the board template 

@@ -14,13 +14,13 @@
 ![5  Boards](https://user-images.githubusercontent.com/87240318/165848002-11024701-3230-421c-a4af-2d16350199d8.png)
 
 # Board Page - Lists + Cards
-![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165848034-e654795e-a5ae-495d-97fd-bfe405aac59c.png)
+![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165860062-57703787-26ac-4696-8681-4126fd5b3b0a.png)
 
 # Board Page - Add List or Add Card
-![7  New List   Card](https://user-images.githubusercontent.com/87240318/165848043-e931df5d-25cb-41d9-87b8-ce308d89c752.png)
+![7  New List   Card](https://user-images.githubusercontent.com/87240318/165860072-e39e5ee4-0965-4295-b57b-822e93234612.png)
 
 # Card Page
-![8  Card](https://user-images.githubusercontent.com/87240318/165848054-b1f30249-c4fe-4cf2-b0f3-1d55a92d8feb.png)
+![8  Card](https://user-images.githubusercontent.com/87240318/165860082-e24fe0df-16b0-4417-b61f-9547eb511cd2.png)
 
 # Color Palette
 ![Color-Palette](https://user-images.githubusercontent.com/87240318/165848068-2f4309b5-2c64-4887-b720-0105d4acf92d.png)

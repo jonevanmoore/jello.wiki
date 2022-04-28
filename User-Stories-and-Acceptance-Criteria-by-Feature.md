@@ -44,6 +44,7 @@
 ### As a logged-in user, I can see the lists on my boards
  - [ ] The correct lists are displayed on the board view page
  - [ ] The lists are displayed in the correct order
+ - [ ] Board Page matches wireframe
 ### As a logged-in user, I can add a list to my boards
  - [ ] There is an Add List button in a list section
  - [ ] Clicking the Add List button opens a form for the title with confirm and cancel buttons

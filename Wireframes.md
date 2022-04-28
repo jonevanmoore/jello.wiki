@@ -22,3 +22,9 @@
 # Card Page
 ![8  Card](https://user-images.githubusercontent.com/87240318/165789196-e6362d3d-f171-4922-81fc-e80661652290.png)
 
+# Color Palette
+![Color-Palette](https://user-images.githubusercontent.com/87240318/165793805-2ab87fdf-38c0-495c-b753-f84a535efc86.png)
+
+# Characters
+![All-Characters](https://user-images.githubusercontent.com/87240318/165794073-4dbda010-4d68-42bf-90af-656963541354.png)
+

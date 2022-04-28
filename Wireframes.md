@@ -1,24 +1,24 @@
 # Splash Page
-![1  Splashpage](https://user-images.githubusercontent.com/87240318/165648569-eebda9c3-66d1-4be3-82ff-7a77aaf7fae3.png)
+![1  Splashpage](https://user-images.githubusercontent.com/87240318/165789113-534146a1-0d9a-4c6c-bc80-b285219dc80a.png)
 
 # Log In
-![2  Login](https://user-images.githubusercontent.com/87240318/165648571-368d531c-93a0-42c9-8b2f-a85651607241.png)
+![2  Login](https://user-images.githubusercontent.com/87240318/165789129-b9cedcf4-6c23-423f-9eba-3185a1220048.png)
 
 # Sign Up
-![3  Signup](https://user-images.githubusercontent.com/87240318/165648574-263f4d95-be87-449a-9901-cc519c7c9024.png)
+![3  Signup](https://user-images.githubusercontent.com/87240318/165789135-d574957d-1ee1-4a63-8cff-6a245f308755.png)
 
 # Add Board
-![4  New Board](https://user-images.githubusercontent.com/87240318/165648579-e77d1e20-eed4-405a-b047-851b58ec3cfe.png)
+![4  New Board](https://user-images.githubusercontent.com/87240318/165789145-5c98433c-affb-4bb1-9b6e-08a9e50f0d37.png)
 
 # Boards Page
-![5  Boards](https://user-images.githubusercontent.com/87240318/165648583-8031da5f-b819-4e2f-9236-204d483d6e21.png)
+![5  Boards](https://user-images.githubusercontent.com/87240318/165789155-5d5fc180-d3fb-4b3d-a66b-0f96c96292b2.png)
 
 # Board Page - Lists + Cards
-![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165648590-11b0b354-3d1b-4efb-8a98-93963d2bec98.png)
+![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165789175-85a90073-0d51-4cb5-838e-86e9e8e84f39.png)
 
 # Board Page - Add List or Add Card
-![7  New List   Card](https://user-images.githubusercontent.com/87240318/165648593-9c0c97ed-263c-412c-83f8-19ec61d907bd.png)
+![7  New List   Card](https://user-images.githubusercontent.com/87240318/165789186-a2f911f2-45ba-4445-8c74-2a13fde31e19.png)
 
 # Card Page
-![8  Card](https://user-images.githubusercontent.com/87240318/165648596-b1057fe2-f388-4f6a-ae6d-6f292e64e16a.png)
+![8  Card](https://user-images.githubusercontent.com/87240318/165789196-e6362d3d-f171-4922-81fc-e80661652290.png)
 

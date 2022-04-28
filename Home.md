@@ -5,3 +5,4 @@ Table of Contents:
 - [Routes by Feature](https://github.com/jonevanmoore/jello-python-project/wiki/Routes-by-Feature)
 - [User Stories and Acceptance Criteria by Feature](https://github.com/jonevanmoore/jello-python-project/wiki/User-Stories-and-Acceptance-Criteria-by-Feature)
 - [Wireframes](https://github.com/jonevanmoore/jello-python-project/wiki/Wireframes)
+- [Database Schema](https://github.com/jonevanmoore/jello-python-project/wiki/DB-Schema)

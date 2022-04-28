@@ -8,22 +8,22 @@
 ![3  Signup](https://user-images.githubusercontent.com/87240318/165789135-d574957d-1ee1-4a63-8cff-6a245f308755.png)
 
 # Add Board
-![4  New Board](https://user-images.githubusercontent.com/87240318/165789145-5c98433c-affb-4bb1-9b6e-08a9e50f0d37.png)
+![4  New Board](https://user-images.githubusercontent.com/87240318/165847981-6c71a39d-680d-4e54-8852-43c1db09a2c2.png)
 
 # Boards Page
-![5  Boards](https://user-images.githubusercontent.com/87240318/165789155-5d5fc180-d3fb-4b3d-a66b-0f96c96292b2.png)
+![5  Boards](https://user-images.githubusercontent.com/87240318/165848002-11024701-3230-421c-a4af-2d16350199d8.png)
 
 # Board Page - Lists + Cards
-![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165789175-85a90073-0d51-4cb5-838e-86e9e8e84f39.png)
+![6  Lists   Cards](https://user-images.githubusercontent.com/87240318/165848034-e654795e-a5ae-495d-97fd-bfe405aac59c.png)
 
 # Board Page - Add List or Add Card
-![7  New List   Card](https://user-images.githubusercontent.com/87240318/165789186-a2f911f2-45ba-4445-8c74-2a13fde31e19.png)
+![7  New List   Card](https://user-images.githubusercontent.com/87240318/165848043-e931df5d-25cb-41d9-87b8-ce308d89c752.png)
 
 # Card Page
-![8  Card](https://user-images.githubusercontent.com/87240318/165789196-e6362d3d-f171-4922-81fc-e80661652290.png)
+![8  Card](https://user-images.githubusercontent.com/87240318/165848054-b1f30249-c4fe-4cf2-b0f3-1d55a92d8feb.png)
 
 # Color Palette
-![Color-Palette](https://user-images.githubusercontent.com/87240318/165793805-2ab87fdf-38c0-495c-b753-f84a535efc86.png)
+![Color-Palette](https://user-images.githubusercontent.com/87240318/165848068-2f4309b5-2c64-4887-b720-0105d4acf92d.png)
 
 # Logos
 ![Jello Blue Logo](https://user-images.githubusercontent.com/87240318/165794629-5039faa2-7b26-4036-8ff5-1c3811e285d9.png)

@@ -44,3 +44,7 @@
 ![Jello-11](https://user-images.githubusercontent.com/87240318/165794677-e844fe49-0eb1-4cf6-806c-3c652e652087.png)
 ![Jello-12](https://user-images.githubusercontent.com/87240318/165794679-620a9807-fbad-4429-bd04-845ad1b16060.png)
 
+# Splashpage || Login || Signup Background Images
+![Left Corner](https://user-images.githubusercontent.com/87240318/165799889-9596a609-db6d-4c3d-999d-89398c829aa9.png)
+![Right Corner](https://user-images.githubusercontent.com/87240318/165799892-0a2b63a5-4f63-4f6e-9c76-e18ced30015e.png)
+

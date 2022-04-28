@@ -29,9 +29,9 @@
 * Users can delete cards in their lists
 
 # F3: Sharing Boards
-* Users can read all boards shared with them (READ)
-* Users can share boards created by them (CREATE)
-* Users can stop sharing boards created by them (DELETE)
+* Users can read all boards shared with them
+* Users can (create) share boards owned by them
+* Users can (delete) stop sharing boards owned by them
 
 # F4: Comments
 * Users can add comments to cards

@@ -26,8 +26,9 @@
 ![Color-Palette](https://user-images.githubusercontent.com/87240318/165848068-2f4309b5-2c64-4887-b720-0105d4acf92d.png)
 
 # Logos
-![Jello Blue Logo](https://user-images.githubusercontent.com/87240318/165794629-5039faa2-7b26-4036-8ff5-1c3811e285d9.png)
-![Jello White Logo](https://user-images.githubusercontent.com/87240318/165794631-00d225b0-ee26-4df9-9968-850cf4e86872.png)
+![Jello-Blue-Logo](https://user-images.githubusercontent.com/87240318/166716973-9ead914e-c837-472a-80b9-80fbc8aee7ab.png)
+![Jello-White-Logo](https://user-images.githubusercontent.com/87240318/166716976-55c9060d-d2e4-4e9e-812e-205884734d73.png)
+
 
 # Characters
 ![All-Characters](https://user-images.githubusercontent.com/87240318/165794073-4dbda010-4d68-42bf-90af-656963541354.png)

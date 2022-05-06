@@ -18,12 +18,12 @@
  - `/boards/:board_id` - lists & cards for a single board
 ### API
 #### Lists
- - `GET /api/boards/:board_id` - collection of lists in a single board
+ - `GET /api/boards/:board_id` - collection of lists, eager loaded on board
  - `POST /api/boards/:board_id/lists` - create a new list
  - `PUT /api/lists/:list_id` -  edit a list title
  - `DELETE /api/lists/:list_id` - delete list
 #### Cards
- - `GET /api/boards/:board_id` - collection of cards in a single list
+ - `GET /api/boards/:board_id` - collection of cards, eager loaded on list
  - `POST /api/lists/:list_id/cards` - create a new card
  - `PUT /api/cards/:card_id` - edit card
  - `DELETE /api/cards/:card_id` - delete card
@@ -34,7 +34,7 @@
  - `DELETE /api/boards/:board_id/users/:user_id` - removing access from a user to a single board
 # F4: Comments
 ### API
- - `GET /api/cards/:card_id/comments` - comment list
+ - `GET /api/boards/:board_id` - comment list, eager loaded on cards
  - `POST /api/cards/:card_id/comments` - create a new comment
  - `DELETE /api/cards/:card_id/comments/:comment_id` - remove a comment
 # Bonus 1: Board Settings

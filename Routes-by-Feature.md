@@ -36,7 +36,6 @@
 ### API
  - `GET /api/cards/:card_id/comments` - comment list
  - `POST /api/cards/:card_id/comments` - create a new comment
- - `PUT /api/cards/:card_id/comments/:comment_id` - edit a comment
  - `DELETE /api/cards/:card_id/comments/:comment_id` - remove a comment
 # Bonus 1: Board Settings
 ### Frontend

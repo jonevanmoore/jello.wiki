@@ -36,7 +36,7 @@
 ### API
  - `GET /api/boards/:board_id` - comment list, eager loaded on cards
  - `POST /api/cards/:card_id/comments` - create a new comment
- - `DELETE /api/cards/:card_id/comments/:comment_id` - remove a comment
+ - `DELETE /api/comments/:comment_id` - remove a comment
 # Bonus 1: Board Settings
 ### Frontend
  - `/boards/:board_id` - settings for a single board
